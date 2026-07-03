@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is Artificial Intelligence?",
+    "expected_answer": "Artificial Intelligence enables machines to perform tasks that normally require human intelligence."
+  },
+  {
+    "question": "What are the requirements of the RAG application?",
+    "expected_answer": "The application should provide a production-ready RAG system with evaluation metrics and source citations."
+  },
+  {
+    "question": "Which embedding model is used?",
+    "expected_answer": "BAAI/bge-small-en-v1.5"
+  },
+  {
+    "question": "Which vector database is used?",
+    "expected_answer": "ChromaDB"
+  },
+  {
+    "question": "Which LLM provider is used?",
+    "expected_answer": "Groq"
+  }
+]

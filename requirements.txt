@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-dotenv
+langchain
+langchain-community
+langchain-groq
+chromadb
+sentence-transformers
+pypdf
+beautifulsoup4
+markdown
+loguru
+pandas
+numpy
+scikit-learn
+python-multipart

@@ -1,0 +1,67 @@
+[
+    {
+        "question": "What is Artificial Intelligence?",
+        "expected_answer": "Artificial Intelligence enables machines to perform tasks that normally require human intelligence.",
+        "predicted_answer": "Artificial Intelligence enables machines to perform tasks that normally require human intelligence.",
+        "evaluation": {
+            "correctness": 0,
+            "faithfulness": 0,
+            "completeness": 0,
+            "relevance": 0,
+            "overall_score": 0,
+            "reason": "```json\n{\n    \"correctness\": 10,\n    \"faithfulness\": 10,\n    \"completeness\": 10,\n    \"relevance\": 10,\n    \"overall_score\": 10,\n    \"reason\": \"The predicted answer matches the expected answer exactly, demonstrating perfect correctness, faithfulness, completeness, and relevance.\"\n}\n```"
+        }
+    },
+    {
+        "question": "What are the requirements of the RAG application?",
+        "expected_answer": "The application should provide a production-ready RAG system with evaluation metrics and source citations.",
+        "predicted_answer": "The requirements of the RAG application include: \n1. A QA service over a document corpus, \n2. backed by a low-cost vector store, \n3. with honest evaluation of retrieval quality, \n4. faithfulness/groundedness + answer relevance, \n5. EM/F1 if the dataset has gold answers, \n6. cost & latency: monthly cost at 100K / 1M / 10M vectors, \n7. p50/p95 retrieval latency, \n8. naming the trade-offs accepted. \n\nDeliverables required are: \n1. Runnable RAG service, \n2. evaluation harness + results file, \n3. cost-comparison table, \n4. README with a short rationale.",
+        "evaluation": {
+            "correctness": 0,
+            "faithfulness": 0,
+            "completeness": 0,
+            "relevance": 0,
+            "overall_score": 0,
+            "reason": "```json\n{\n    \"correctness\": 8,\n    \"faithfulness\": 6,\n    \"completeness\": 9,\n    \"relevance\": 8,\n    \"overall_score\": 7.8,\n    \"reason\": \"The predicted answer provides a detailed list of requirements for the RAG application, including evaluation metrics and cost considerations. However, it does not explicitly mention 'production-ready RAG system' and 'source citations' as required in the expected answer. The predicted answer is mostly faithful to the expected answer but lacks some specific details.\"\n}\n```"
+        }
+    },
+    {
+        "question": "Which embedding model is used?",
+        "expected_answer": "BAAI/bge-small-en-v1.5",
+        "predicted_answer": "I couldn't find relevant information in the uploaded documents.",
+        "evaluation": {
+            "correctness": 0,
+            "faithfulness": 0,
+            "completeness": 0,
+            "relevance": 0,
+            "overall_score": 0,
+            "reason": "```json\n{\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"completeness\": 1,\n    \"relevance\": 1,\n    \"overall_score\": 1,\n    \"reason\": \"The predicted answer does not match the expected answer and states a lack of relevant information.\"\n}\n```"
+        }
+    },
+    {
+        "question": "Which vector database is used?",
+        "expected_answer": "ChromaDB",
+        "predicted_answer": "I couldn't find relevant information in the uploaded documents.",
+        "evaluation": {
+            "correctness": 0,
+            "faithfulness": 0,
+            "completeness": 0,
+            "relevance": 0,
+            "overall_score": 0,
+            "reason": "```json\n{\n    \"correctness\": 1,\n    \"faithfulness\": 8,\n    \"completeness\": 2,\n    \"relevance\": 2,\n    \"overall_score\": 2,\n    \"reason\": \"The predicted answer does not match the expected answer, and it indicates a lack of relevant information.\"\n}\n```"
+        }
+    },
+    {
+        "question": "Which LLM provider is used?",
+        "expected_answer": "Groq",
+        "predicted_answer": "I couldn't find relevant information in the uploaded documents.",
+        "evaluation": {
+            "correctness": 0,
+            "faithfulness": 0,
+            "completeness": 0,
+            "relevance": 0,
+            "overall_score": 0,
+            "reason": "```json\n{\n    \"correctness\": 1,\n    \"faithfulness\": 8,\n    \"completeness\": 2,\n    \"relevance\": 2,\n    \"overall_score\": 2,\n    \"reason\": \"The predicted answer does not match the expected answer, but it provides a plausible explanation for the lack of information.\"\n}\n```"
+        }
+    }
+]
