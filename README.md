@@ -72,7 +72,7 @@ Applied-Ai/
 Clone the repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone <git clone https://github.com/khushi-1102/applied-ai-rag.git>
 ```
 
 Move into the project
